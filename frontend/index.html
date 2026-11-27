@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Scout | Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Job Scout</h1>
+        <p>Track your applications. Stay ahead.</p>
+      </div>
+      <span class="logo">JS</span>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div><span>Total Applications</span><strong id="total">0</strong></div>
+        <div><span>Applied</span><strong id="applied">0</strong></div>
+        <div><span>Interviews</span><strong id="interviews">0</strong></div>
+        <div><span>Offers</span><strong id="offers">0</strong></div>
+      </section>
+
+      <section class="panel">
+        <h2>Add an application</h2>
+        <form id="job-form">
+          <input id="company" placeholder="Company name" required>
+          <input id="position" placeholder="Job position" required>
+          <select id="status">
+            <option>Applied</option>
+            <option>Interview</option>
+            <option>Rejected</option>
+            <option>Offer</option>
+          </select>
+          <button type="submit">Add application</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="list-heading">
+          <h2>Your applications</h2>
+          <button id="refresh" class="secondary">Refresh</button>
+        </div>
+        <div id="message"></div>
+        <div id="jobs"></div>
+      </section>
+    </main>
+    <footer>Job Scout · Built to keep your career moving.</footer>
+  </div>
+  <script type="module" src="src.js"></script>
+</body>
+</html>

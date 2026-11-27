@@ -1,0 +1,16 @@
+
+# Terraform state and secrets
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.backup
+.terraform/
+.env
+
+# Generated files and sensitive state
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
+*.zip

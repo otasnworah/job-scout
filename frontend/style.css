@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #172033;
+}
+.app { max-width: 1050px; margin: auto; padding: 35px 22px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+header h1 { margin: 0; font-size: 30px; }
+header p { color: #718096; margin-top: 8px; }
+.logo {
+  background: #3157d5; color: white; padding: 13px;
+  border-radius: 12px; font-weight: bold;
+}
+main { margin-top: 30px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.stats div, .panel {
+  background: white; border-radius: 12px; padding: 22px;
+  box-shadow: 0 3px 15px #18264b0b;
+}
+.stats span { display: block; color: #718096; font-size: 13px; }
+.stats strong { display: block; font-size: 27px; margin-top: 10px; }
+.panel { margin-top: 22px; }
+h2 { font-size: 18px; margin-top: 0; }
+form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 12px; }
+input, select {
+  min-width: 0; padding: 13px; border: 1px solid #dce1eb;
+  border-radius: 7px; font-size: 14px; background: white;
+}
+button {
+  background: #3157d5; color: white; border: 0;
+  border-radius: 7px; padding: 13px 17px;
+  cursor: pointer; font-weight: bold;
+}
+button:disabled { opacity: .6; cursor: wait; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; }
+.secondary { background: #edf1ff; color: #3157d5; padding: 9px 14px; }
+.job {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 17px 0; border-top: 1px solid #edf0f5; gap: 12px;
+}
+.job h3 { margin: 0 0 6px; font-size: 15px; }
+.job p { margin: 0; color: #718096; font-size: 13px; }
+.status { background: #edf1ff; color: #3157d5; padding: 7px 10px; border-radius: 20px; font-size: 12px; }
+#message { color: #718096; font-size: 13px; margin-bottom: 10px; }
+.empty { color: #718096; padding: 20px 0; }
+footer { text-align: center; color: #8791a5; font-size: 12px; padding: 30px; }
+@media(max-width: 700px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  form { grid-template-columns: 1fr; }
+  .job { align-items: flex-start; }
+}
+
+.job { flex-wrap: wrap; }
+.job > div:last-child { display: flex; gap: 8px; }
+.edit-btn, .delete-btn { padding: 8px 12px; font-size: 12px; }
+.edit-btn { background: #3157d5; }
+.delete-btn { background: #c0392b; }
